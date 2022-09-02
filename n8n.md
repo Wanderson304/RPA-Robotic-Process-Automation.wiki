@@ -1,0 +1,16 @@
+**n8n**
+
+[Doc n8n](https://docs.n8n.io/) <br>
+[n8n - Workflow Automation Github](https://github.com/n8n-io) <br>
+
+[N8N Para Iniciantes [CURSO GRATUITO] - Autotic](https://www.youtube.com/playlist?list=PL6WacTcxV8LNZ5GdizziokY6aDKbEjroA) <br>
+[Curso GRATUITO de N8N Para Iniciantes [VERSÃO COMPLETA] | Autotic](https://www.youtube.com/watch?v=RJ6mqfm0UyQ) <br>
+[Automatiza tu vida con n8n: primer directo!](https://www.youtube.com/watch?v=csP5__qSyTU) <br>
+[Como criar um Chatbot Multi nível usando o N8N e Google Sheets? - JOB REAL](https://www.youtube.com/watch?v=zYL5CzMc-1E) <br>
+[Revisão: N8N do Zero - Nossos principais aprendizados do N8N](https://www.youtube.com/watch?v=TSP5S_BZMyA) <br>
+[Apresentando: N8N Community Nodes](https://www.youtube.com/watch?v=z5KxZrOyZVE) <br>
+[Notificação automática para o seu e-commerce com workflow usando N8N + Api + WooCommerce](https://www.youtube.com/watch?v=US7yBp2GdDg&list=PLVvbmF6_9sfzfUfEs55yhvNeXh99qVowx) <br>
+
+**Outros**
+
+[Tutorias n8n](https://blog.n8n.io/tag/tutorial/) <br>
