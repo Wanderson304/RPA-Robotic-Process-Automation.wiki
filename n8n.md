@@ -10,6 +10,7 @@
 [Revisão: N8N do Zero - Nossos principais aprendizados do N8N](https://www.youtube.com/watch?v=TSP5S_BZMyA) <br>
 [Apresentando: N8N Community Nodes](https://www.youtube.com/watch?v=z5KxZrOyZVE) <br>
 [Notificação automática para o seu e-commerce com workflow usando N8N + Api + WooCommerce](https://www.youtube.com/watch?v=US7yBp2GdDg&list=PLVvbmF6_9sfzfUfEs55yhvNeXh99qVowx) <br>
+[Curso GRATUITO de N8N Para Iniciantes](https://www.youtube.com/watch?v=RJ6mqfm0UyQ) <br>
 
 **Outros**
 
