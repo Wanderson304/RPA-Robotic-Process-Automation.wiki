@@ -2,6 +2,7 @@
 
 [Doc n8n](https://docs.n8n.io/) <br>
 [n8n - Workflow Automation Github](https://github.com/n8n-io) <br>
+[Docker n8n](https://github.com/n8n-io/n8n-hosting) <br>
 
 [N8N Para Iniciantes [CURSO GRATUITO] - Autotic](https://www.youtube.com/playlist?list=PL6WacTcxV8LNZ5GdizziokY6aDKbEjroA) <br>
 [Curso GRATUITO de N8N Para Iniciantes [VERSÃO COMPLETA] | Autotic](https://www.youtube.com/watch?v=RJ6mqfm0UyQ) <br>
