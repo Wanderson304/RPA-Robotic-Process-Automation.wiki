@@ -15,6 +15,8 @@
 [Agentes de IA com n8n](https://www.udemy.com/course/agentes-de-ia-com-n8n/?srsltid=AfmBOor-uDQ0vU3yOUo091nFZxi7m_NVH-vhREwefAxriM3DDGHgrOoI&couponCode=ST15MT20425G3) <br>
 [Curso n8n + IA](https://www.instagram.com/p/DJwg0a7u26P/?hl=pt-br) <br>
 [GG Nocode](https://www.ggnocode.com/aula-gratuita) <br>
+[Curso Dify](https://nocodestartup.io/curso-dify/?utm_source=site&utm_medium=header-site&utm_campaign=ppt-dify&utm_content=header-formacoes-dify&conversion=ppt-dify) <br>
+[formação gestor de IA](https://nocodestartup.io/formacao-gestor-agentes-ia/?utm_source=site&utm_medium=header-site&utm_campaign=ppt-agentes-ia&utm_content=header-formacoes-agentes-ia&conversion=ppt-agentes-ia) <br>
 
 **Outros**
 
