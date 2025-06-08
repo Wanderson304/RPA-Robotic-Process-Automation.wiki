@@ -18,9 +18,9 @@
 [Curso Dify](https://nocodestartup.io/curso-dify/?utm_source=site&utm_medium=header-site&utm_campaign=ppt-dify&utm_content=header-formacoes-dify&conversion=ppt-dify) <br>
 [Formação gestor de IA](https://nocodestartup.io/formacao-gestor-agentes-ia/?utm_source=site&utm_medium=header-site&utm_campaign=ppt-agentes-ia&utm_content=header-formacoes-agentes-ia&conversion=ppt-agentes-ia) <br>
 
-**erros cronológicos**
+**Erros cronológicos**
 
-[????]() <br>
+[N8N - set environment variable N8N_SECURE_COOKIE to false [PROBLEM SOLVED]](https://www.youtube.com/watch?v=jRScwjQT3hI) <br>
 [????]() <br>
 
 **Outros**
