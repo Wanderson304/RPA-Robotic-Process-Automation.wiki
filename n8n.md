@@ -36,3 +36,7 @@ Obs: adicone a minha [[N8N_SECURE_COOKIE: false]] na etapa do app n8n, dentro do
 [Curso Intensivo de N8N](https://www.youtube.com/watch?v=ajFT0ChbOmE&list=PL6WacTcxV8LNZ5GdizziokY6aDKbEjroA&index=3) <br>
 [Curso de Setup do N8N](https://www.youtube.com/watch?v=ajFT0ChbOmE&list=PL6WacTcxV8LNZ5GdizziokY6aDKbEjroA&index=3) <br>
 [N8N + WhatsApp GRÁTIS: Crie seu Agente de IA sem gastar NADA! (Tutorial fácil para iniciantes 2025)](https://www.youtube.com/watch?v=KkKlfAb3TSI) - [[TOP]] <br>
+
+**Sites e Blogs**
+
+[Autotic.](https://autotic.com.br/cursos/) <br>
