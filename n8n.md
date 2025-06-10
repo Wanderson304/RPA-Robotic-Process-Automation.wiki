@@ -27,8 +27,8 @@
 
 **Erros cronológicos**
 
-[N8N - set environment variable N8N_SECURE_COOKIE to false [PROBLEM SOLVED]](https://www.youtube.com/watch?v=jRScwjQT3hI) <br>
-[????]() <br>
+[N8N - set environment variable N8N_SECURE_COOKIE to false](https://medium.com/@muhiminulhasan.me/fix-the-n8n-secure-cookie-error-the-right-way-5b46b88ff468) <br>
+Obs: adicone a minha [[N8N_SECURE_COOKIE: false]] na etapa do app n8n, dentro do Docker Compose <br>
 
 **Outros**
 
