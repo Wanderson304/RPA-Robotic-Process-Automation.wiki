@@ -22,6 +22,7 @@ Associado a [Emails marketing](https://github.com/Wanderson304/Marketing-e-Comun
 
 **Instalação**
 
+[Curso setup N8N](https://autotic.com.br/n8n-curso-completo-de-setup/?utm_source=pagina&utm_medium=cursos&utm_campaign=organico) - Faça esse treinamento <br>
 [Como INSTALAR N8N RAPIDÃO usando NPM)](https://www.youtube.com/watch?v=ezTfw4Y9yos) <br>
 [Como configurar servidor N8N com Node.js, NPM e NGINX no Linux](https://www.rcbrasil.com.br/como-configurar-servidor-n8n-com-node-js-npm-e-nginx-no-linux/) <br>
 [ Instalando um Servidor N8N Docker com NGINX no Ubuntu 24.04](https://www.rcbrasil.com.br/instalando-um-servidor-n8n-docker-com-nginx-no-ubuntu-24-04/) <br>
@@ -41,4 +42,4 @@ Obs: adicone a minha [[N8N_SECURE_COOKIE: false]] na etapa do app n8n, dentro do
 
 **Sites e Blogs**
 
-[Autotic.](https://autotic.com.br/cursos/) <br>
+[Autotic](https://autotic.com.br/cursos/) - Vários cursos <br>
