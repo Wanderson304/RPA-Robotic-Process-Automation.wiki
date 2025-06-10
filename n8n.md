@@ -4,7 +4,7 @@
 [n8n - Workflow Automation Github](https://github.com/n8n-io) <br>
 [Docker n8n](https://docs.n8n.io/hosting/installation/server-setups/docker-compose/#6-create-docker-compose-file) <br>
 
-[N8N Para Iniciantes [CURSO GRATUITO] - Autotic](https://www.youtube.com/playlist?list=PL6WacTcxV8LNZ5GdizziokY6aDKbEjroA) <br>
+[Curso N8N Gratuito Para Iniciantes 2025](https://www.youtube.com/watch?v=-Ka4YKW7RwM) <br> <br>
 [Curso GRATUITO de N8N Para Iniciantes [VERSÃO COMPLETA] | Autotic](https://www.youtube.com/watch?v=RJ6mqfm0UyQ) <br>
 [Automatiza tu vida con n8n: primer directo!](https://www.youtube.com/watch?v=csP5__qSyTU) <br>
 [Como criar um Chatbot Multi nível usando o N8N e Google Sheets? - JOB REAL](https://www.youtube.com/watch?v=zYL5CzMc-1E) <br>
