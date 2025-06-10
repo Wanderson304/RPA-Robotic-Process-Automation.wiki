@@ -21,6 +21,7 @@
 **Instalação**
 
 [Como INSTALAR N8N RAPIDÃO usando NPM)](https://www.youtube.com/watch?v=ezTfw4Y9yos) <br>
+[Como configurar servidor N8N com Node.js, NPM e NGINX no Linux](https://www.rcbrasil.com.br/como-configurar-servidor-n8n-com-node-js-npm-e-nginx-no-linux/) <br>
 
 **Erros cronológicos**
 
