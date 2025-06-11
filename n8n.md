@@ -7,7 +7,7 @@
 Associado a [Emails marketing](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Emails-marketing) <br>
 Associado a [Formação/NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/0-Forma%C3%A7%C3%A3o) <br>
 
-[Curso N8N Gratuito Para Iniciantes 2025](https://www.youtube.com/watch?v=3gvHpRoteyU&list=PL6WacTcxV8LMKihaX7PaDi5Ve37iXZviW) - Aula 05 - ... <br>
+[Curso N8N Gratuito Para Iniciantes 2025](https://www.youtube.com/watch?v=3gvHpRoteyU&list=PL6WacTcxV8LMKihaX7PaDi5Ve37iXZviW) - Aula 07 - ... <br>
 [Como criar um Chatbot Multi nível usando o N8N e Google Sheets? - JOB REAL](https://www.youtube.com/watch?v=zYL5CzMc-1E) <br>
 [Revisão: N8N do Zero - Nossos principais aprendizados do N8N](https://www.youtube.com/watch?v=TSP5S_BZMyA) <br>
 [Apresentando: N8N Community Nodes](https://www.youtube.com/watch?v=z5KxZrOyZVE) <br>
