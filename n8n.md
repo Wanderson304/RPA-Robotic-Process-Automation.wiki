@@ -12,6 +12,7 @@ Associado a [Emails marketing](https://github.com/Wanderson304/Marketing-e-Comun
 [Apresentando: N8N Community Nodes](https://www.youtube.com/watch?v=z5KxZrOyZVE) <br>
 [Notificação automática para o seu e-commerce com workflow usando N8N + Api + WooCommerce](https://www.youtube.com/watch?v=US7yBp2GdDg&list=PLVvbmF6_9sfzfUfEs55yhvNeXh99qVowx) <br>
 [Curso GRATUITO de N8N Para Iniciantes](https://www.youtube.com/watch?v=-Ka4YKW7RwM&t=1s) <br>
+[AGENTES DE IA NO N8N: Curso Completo para Iniciantes](https://www.youtube.com/watch?v=LYXT5bJsaVo) <br>
 
 [Agentes de IA com n8n](https://www.udemy.com/course/agentes-de-ia-com-n8n/?srsltid=AfmBOor-uDQ0vU3yOUo091nFZxi7m_NVH-vhREwefAxriM3DDGHgrOoI&couponCode=ST15MT20425G3) <br>
 [Curso n8n + IA](https://www.instagram.com/p/DJwg0a7u26P/?hl=pt-br) <br>
