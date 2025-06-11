@@ -5,6 +5,7 @@
 [Docker n8n](https://docs.n8n.io/hosting/installation/server-setups/docker-compose/#6-create-docker-compose-file) <br>
 
 Associado a [Emails marketing](https://github.com/Wanderson304/Marketing-e-Comunicacao/wiki/Emails-marketing) <br>
+Associado a [Formação/NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/0-Forma%C3%A7%C3%A3o) <br>
 
 [Curso N8N Gratuito Para Iniciantes 2025](https://www.youtube.com/watch?v=3gvHpRoteyU&list=PL6WacTcxV8LMKihaX7PaDi5Ve37iXZviW) - Aula 05 - ... <br>
 [Como criar um Chatbot Multi nível usando o N8N e Google Sheets? - JOB REAL](https://www.youtube.com/watch?v=zYL5CzMc-1E) <br>
