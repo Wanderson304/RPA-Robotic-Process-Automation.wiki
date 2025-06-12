@@ -11,6 +11,11 @@ Associado a [Formação/NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/
 [Como criar um Chatbot Multi nível usando o N8N e Google Sheets? - JOB REAL](https://www.youtube.com/watch?v=zYL5CzMc-1E) <br>
 [Revisão: N8N do Zero - Nossos principais aprendizados do N8N](https://www.youtube.com/watch?v=TSP5S_BZMyA) <br>
 [Apresentando: N8N Community Nodes](https://www.youtube.com/watch?v=z5KxZrOyZVE) <br>
+
+[Tutorial Completo N8N: Como Criar Agentes de IA para Dados em 2025 usando Google Sheets e ChatGPT](https://www.youtube.com/watch?v=LYDpqh4QZC8&list=PL3WY3Y8Zc6wSpRN_fNj3qv6VFA1vP19-k&index=13) <br>
+[AI Agents: Projeto Completo com Dify, N8N e ChatGPT - Quem sabe faz ao vivo](https://www.youtube.com/watch?v=iLxw4Q6gUxE&list=PL3WY3Y8Zc6wSpRN_fNj3qv6VFA1vP19-k&index=11) <br>
+[Desenvolvendo Agentes de IA com Python, N8N e Groq](https://www.youtube.com/watch?v=C38z-UM-39w&list=PL3WY3Y8Zc6wSpRN_fNj3qv6VFA1vP19-k&index=3) <br>
+
 [Notificação automática para o seu e-commerce com workflow usando N8N + Api + WooCommerce](https://www.youtube.com/watch?v=US7yBp2GdDg&list=PLVvbmF6_9sfzfUfEs55yhvNeXh99qVowx) <br>
 [Curso GRATUITO de N8N Para Iniciantes](https://www.youtube.com/watch?v=-Ka4YKW7RwM&t=1s) <br>
 [AGENTES DE IA NO N8N: Curso Completo para Iniciantes](https://www.youtube.com/watch?v=LYXT5bJsaVo) <br>
