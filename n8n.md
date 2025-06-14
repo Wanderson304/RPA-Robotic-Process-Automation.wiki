@@ -26,7 +26,7 @@ Associado a [Formação/NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/
 
 [GG Nocode](https://www.ggnocode.com/aula-gratuita) <br>
 [Curso Dify](https://nocodestartup.io/curso-dify/?utm_source=site&utm_medium=header-site&utm_campaign=ppt-dify&utm_content=header-formacoes-dify&conversion=ppt-dify) <br>
-[Formação gestor de IA](https://nocodestartup.io/formacao-gestor-agentes-ia/?utm_source=site&utm_medium=header-site&utm_campaign=ppt-agentes-ia&utm_content=header-formacoes-agentes-ia&conversion=ppt-agentes-ia) - [JÁ ESTÁ PAGO AQUI](https://drive.google.com/drive/shared-with-me) <br>
+[Formação gestor de IA](https://drive.google.com/drive/folders/1VqwluhWObfC-SADMFICwWxgHD-1NJ-eX) - Curso está no Google Drive <br>
 
 **Instalação**
 
