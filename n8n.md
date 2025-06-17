@@ -48,6 +48,10 @@ Obs: adicone a minha [[N8N_SECURE_COOKIE: false]] na etapa do app n8n, dentro do
 [Curso de Setup do N8N](https://www.youtube.com/watch?v=ajFT0ChbOmE&list=PL6WacTcxV8LNZ5GdizziokY6aDKbEjroA&index=3) <br>
 [N8N + WhatsApp GRÁTIS: Crie seu Agente de IA sem gastar NADA! (Tutorial fácil para iniciantes 2025)](https://www.youtube.com/watch?v=KkKlfAb3TSI) - [[TOP]] <br>
 
+**Workflows**
+
+[Automatize os cortes e postagens das suas lives com n8n.](https://pages.cajuflow.com/corta-posta?utm_source=MetaAds&utm_medium=Others&utm_campaign=CP062025&utm_content=ADS_CP_002_SEIS_WORKFLOWS&utm_id=120229870219120029&utm_term=120229870219130029&fbclid=PAQ0xDSwK-QXhleHRuA2FlbQEwAGFkaWQBqyR_Z5WJzQGn9iujjkoD0oKVFnDoi1qhvuMDbhlt05Fxdg5MdNfYOuaPM2PbkO9l6Vm3lik_aem_LYeHEMqlxX9GxKXkzSZlUw) 
+
 **Sites e Blogs**
 
 [Autotic](https://autotic.com.br/cursos/) - Vários cursos <br>
