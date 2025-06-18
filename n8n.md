@@ -20,6 +20,7 @@ Associado a [Formação/NodeJS](https://github.com/Wanderson304/Dev-NodeJS/wiki/
 [Curso GRATUITO de N8N Para Iniciantes](https://www.youtube.com/watch?v=-Ka4YKW7RwM&t=1s) <br>
 [AGENTES DE IA NO N8N: Curso Completo para Iniciantes](https://www.youtube.com/watch?v=LYXT5bJsaVo) <br>
 
+[Desafio Gestor de Agentes]() - [[Está no Google driver]]<br>
 [Agentes de IA com n8n](https://www.udemy.com/course/agentes-de-ia-com-n8n/?srsltid=AfmBOor-uDQ0vU3yOUo091nFZxi7m_NVH-vhREwefAxriM3DDGHgrOoI&couponCode=ST15MT20425G3) <br>
 [Curso n8n + IA](https://www.instagram.com/p/DJwg0a7u26P/?hl=pt-br) <br>
 [n8n Completo: Crie agentes de IA rápido, fácil e sem código](https://www.udemy.com/course/n8n-agentes-de-ia-e-multiagentes-de-ia/?utm_source=adwords&utm_medium=udemyads&utm_campaign=MX_FF-CONV_BR_Search-NB_DSA_GammaCatchall_la.PT_Google&campaigntype=Search&portfolio=Brazil&language=PT&product=Course&test=&audience=DSA&topic=&priority=Gamma&funnel=Conversion&utm_content=&utm_term=_._ag_171903008064_._ad_706479958704_._kw__._de_c_._dm__._pl__._ti_dsa-1456167871416_._li_9197305_._pd__._&matchtype=&gad_source=1&gad_campaignid=21493064588&gbraid=0AAAAADROdO3FqIJNQs6rCrGflBcYWXrRA&gclid=CjwKCAjwr5_CBhBlEiwAzfwYuA2mN5bf6UaVDpbOVj_3zkqnxiUMQDq5L8a3cKdX5UVF9ss0AaB1zBoCD9QQAvD_BwE&couponCode=2021PM25) <br>
