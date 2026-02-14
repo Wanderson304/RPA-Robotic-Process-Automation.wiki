@@ -8,4 +8,5 @@
 
 [Automação de comentários no Instagram e resposta no Direct no N8N - Adeus Manychat [Template Grátis]](https://www.youtube.com/watch?v=r-hikC1mAbM) - [[BASE]] <br>
 [ADEUS ManyChat: Automação "Eu Quero" no Instagram com n8n (Novo Método)](https://www.youtube.com/watch?v=BNJeid57ih8)  - [[BASE]] <br>
+[Manychat NUNCA MAIS! Automação de Instagram INSANA com N8N (Tutorial)](https://www.youtube.com/watch?v=6z64_qCuFus) - [[BASE]] <br>
 
